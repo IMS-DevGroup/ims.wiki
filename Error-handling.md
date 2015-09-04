@@ -1,4 +1,3 @@
-# Error handling
 To return errors from your controller into our application view just do: 
 
 `flash[:type] ="ERROR MESSAGE"`
